@@ -62,7 +62,7 @@ saving and loading.
 
 - 60 fps by default (30 fps can be chosen in Options > Graphics), using all four CPU cores.
 - 16 languages: English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish,
-  Portuguese, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese. Japanese and Chinese use the
+  Portuguese, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese. Korean, Japanese and Chinese use the
   Vita's system font; text the game has no translation for is shown in English.
 - The app checks GitHub for new releases and can update itself.
 
@@ -86,22 +86,11 @@ This is a work in progress: see [Known Issues](#6-known-issues).
    (`UserData2` ... `UserData8` for the other neighbourhoods). `Sims.exe` is not needed.
 3. Start VitaSim. The first start builds a few caches and takes longer.
 
-### Fonts (optional, for the original look)
+### Fonts
 
-The original game draws part of its text with Windows fonts, which cannot be distributed. Without them VitaSim uses
-a free stand-in (Comic Neue, SIL OFL 1.1) and the Vita's own system fonts, so every language works out of the box.
-For the original look, copy these files from the `C:\Windows\Fonts` folder of a Windows PC you own to
-`ux0:data/vitasim/Fonts/` (create the folder):
-
-| Language | Files | Used for |
-|---|---|---|
-| All languages | `comic.ttf` (Comic Sans MS) | buttons, labels, most of the interface |
-| All languages | `times.ttf`, `cour.ttf`, `lucon.ttf` (Times New Roman, Courier New, Lucida Console) | the few screens that use them |
-| Korean | `gulim.ttc` (Gulim) | all Korean text; VitaSim reads its built-in 13-pixel bitmaps, exactly like the original |
-| Japanese | none | always drawn with the Vita's Japanese system font |
-| English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish, Portuguese, Polish | none beyond the first two rows | most text comes from the game's own bitmap fonts |
-
-Restart VitaSim after copying.
+No font files are needed. VitaSim draws text with the game's own bitmap fonts, a free stand-in (Comic Neue,
+SIL OFL 1.1) and the Vita's built-in system fonts for Korean, Japanese and Chinese. Font files in a
+`ux0:data/vitasim/Fonts/` folder are not used.
 
 ### Custom content (optional)
 
