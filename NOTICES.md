@@ -30,7 +30,7 @@ statically linked. Licence: [`LICENSES/LGPL-2.1.txt`](LICENSES/LGPL-2.1.txt).
 
 ### Mbed TLS: Apache License 2.0
 
-[Mbed TLS](https://github.com/Mbed-TLS/mbedtls), used for the update check over HTTPS. Licence:
+[Mbed TLS](https://github.com/Mbed-TLS/mbedtls), used for the update check and the update download over HTTPS. Licence:
 [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt).
 
 ### zlib: zlib License
@@ -50,7 +50,8 @@ statically linked. Licence: [`LICENSES/LGPL-2.1.txt`](LICENSES/LGPL-2.1.txt).
 
 ### JUnzip: public domain
 
-[JUnzip](https://github.com/jokkebk/JUnzip) by Joonas Pihlajamaa, released into the public domain.
+[JUnzip](https://github.com/jokkebk/JUnzip) by Joonas Pihlajamaa, released into the public domain (unpacks a
+downloaded update).
 
 ### CapUnlocker and CoreUnlocker80000H: MIT
 
@@ -76,6 +77,10 @@ The update check uses the Mozilla CA certificate list (`cacert.pem`, Mozilla Pub
 
 [Comic Neue](https://github.com/crozynski/comicneue) by Craig Rozynski and Hrant Papazian, shipped unmodified in the
 app. Licence: [`LICENSES/OFL-1.1-ComicNeue.txt`](LICENSES/OFL-1.1-ComicNeue.txt).
+
+## VitaSim NX (Nintendo Switch)
+
+The Switch port has its own notices at [Reyanon/VitaSim-NX](https://github.com/Reyanon/VitaSim-NX/blob/main/NOTICES.md).
 
 ## The Sims
 

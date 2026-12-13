@@ -21,6 +21,11 @@
   clean-room C99 &middot; SimAntics interpreter &middot; isometric renderer on vitaGL
 </p>
 
+<p align="center">
+  <a href="https://github.com/Reyanon/VitaSim-NX"><b>&#127918; Looking for the Nintendo Switch version? &rarr; Reyanon/VitaSim-NX</b></a><br>
+  <sub>VitaSim NX is released together with VitaSim, with the same version numbers.</sub>
+</p>
+
 > **VitaSim is a port of The Sims 1 for PC to the PS Vita.** It works with every complete edition of the PC game: **The Sims Legacy Collection** (Steam / Epic Games Store),
 > **The Sims Complete Collection**, and the earlier all-in-one editions. Copy the files of your own
 > installed game; VitaSim contains no game files.
@@ -93,6 +98,8 @@ The port runs on the files of your own installed copy of The Sims 1 for PC; noth
    `C:\Program Files (x86)\Maxis\The Sims`) to `ux0:data/vitasim/` on the Vita, keeping the folder layout: `GameData`, `UIGraphics`, `SoundData`, `Music`, `ExpansionShared`,
    `ExpansionPack` ... `ExpansionPack7`, `Downloads`, the `Template*` folders and `UserData`
    (`UserData2` ... `UserData8` for the other neighbourhoods). `Sims.exe` is not needed.
+   Optional: some lines have no translation in the game files of non-English editions and are shown in English;
+   `VitaSim-vX.Y.Z-translations.zip` from the same release fills them in (unzip it to `ux0:`, it adds `ux0:data/vitasim/lang/`).
 3. Start VitaSim. The first start builds a few caches and takes longer.
 
 ### Fonts
