@@ -16,7 +16,7 @@
 <h1 align="center">VitaSim</h1>
 
 <p align="center">
-  <b>A life simulation engine for PlayStation Vita, compatible with The Sims Legacy Collection, The Sims Complete Collection and the earlier complete editions</b><br>
+  <b>A life simulation engine for the PlayStation Vita, compatible with The Sims for PC: every complete edition, with all expansion packs</b><br>
   clean-room C99 &middot; SimAntics interpreter &middot; isometric renderer on vitaGL &middot; all expansion packs
 </p>
 
