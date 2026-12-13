@@ -16,16 +16,20 @@
 <h1 align="center">VitaSim</h1>
 
 <p align="center">
-  <b>A life simulation engine for PlayStation Vita, compatible with The Sims Legacy Collection and The Sims Complete Collection</b><br>
+  <b>A life simulation engine for PlayStation Vita, compatible with The Sims Legacy Collection, The Sims Complete Collection and the earlier complete editions</b><br>
   clean-room C99 &middot; SimAntics interpreter &middot; isometric renderer on vitaGL &middot; all expansion packs
 </p>
+
+> **Works with every complete edition of The Sims:** **The Sims Legacy Collection** (Steam / Epic Games Store),
+> **The Sims Complete Collection**, and the earlier all-in-one editions of the PC game. Copy the files of your own
+> installed game; VitaSim contains no game files.
 
 ---
 
 > The VitaSim logo is an original design inspired by The Sims. VitaSim is a fan project. It is not affiliated
 > with, endorsed or sponsored by Electronic Arts or Maxis. The Sims is a trademark of Electronic Arts Inc.
-> VitaSim contains no game files. To play, buy **The Sims Legacy Collection** on Steam or the Epic Games Store
-> (or use your own **The Sims Complete Collection**) and copy your own installed files to the Vita.
+> VitaSim contains no game files. To play, use your own installed copy of **The Sims Legacy Collection** (Steam / Epic
+> Games Store), **The Sims Complete Collection** or an earlier complete edition, and copy its files to the Vita.
 
 ## Table of Contents
 
@@ -43,7 +47,7 @@
 ## 1. Introduction
 
 VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your
-own copy of The Sims Legacy Collection or The Sims Complete Collection. It aims to look and behave as closely as possible to the original PC game.
+own copy of the game (Legacy Collection, Complete Collection or an earlier complete edition). It aims to look and behave as closely as possible to the original PC game.
 
 Two interfaces, switchable at any time in Settings > Basic (chosen on the first start, with a preview of both):
 
@@ -72,15 +76,17 @@ This is a work in progress: see [Known Issues](#6-known-issues).
 
 - A PS Vita with HENkaku / Ensō and VitaShell.
 - `ur0:data/external/libshacccg.suprx` (the runtime shader compiler used by vitaGL).
-- **The Sims Legacy Collection** (Steam or the Epic Games Store) or **The Sims Complete Collection**, your own copy
-  (not included).
+- Your own copy of The Sims for the PC (not included), any complete edition:
+  - **The Sims Legacy Collection** (Steam / Epic Games Store),
+  - **The Sims Complete Collection**,
+  - or an earlier all-in-one edition of the game with its expansion packs.
 - About 2.5 GB free on the memory card for your installed files.
 
 ## 4. Installation
 
 1. Download `VitaSim_vX.Y.Z.vpk` from the [latest release](../../releases/latest) and install it with VitaShell. **You only need the VPK**: the release's `lgpl-sources` and `relink-kit` zips are there for the LGPL licence of vitaGL / vitaShaRK (see [NOTICES.md](NOTICES.md)).
 2. Copy the files of your own installation (Legacy Collection, for example
-   `C:\Program Files (x86)\Steam\steamapps\common\The Sims Legacy Collection`; Complete Collection, for example
+   `C:\Program Files (x86)\Steam\steamapps\common\The Sims Legacy Collection`; Complete Collection and the earlier disc editions, for example
    `C:\Program Files (x86)\Maxis\The Sims`) to `ux0:data/vitasim/` on the Vita, keeping the folder layout: `GameData`, `UIGraphics`, `SoundData`, `Music`, `ExpansionShared`,
    `ExpansionPack` ... `ExpansionPack7`, `Downloads`, the `Template*` folders and `UserData`
    (`UserData2` ... `UserData8` for the other neighbourhoods). `Sims.exe` is not needed.
