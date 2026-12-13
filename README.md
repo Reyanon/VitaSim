@@ -16,12 +16,13 @@
 <h1 align="center">VitaSim</h1>
 
 <p align="center">
-  <b>For the PlayStation Vita &middot; compatible with The Sims for PC: every complete edition, with all expansion packs</b><br>
-  clean-room C99 &middot; SimAntics interpreter &middot; isometric renderer on vitaGL &middot; all expansion packs
+  <b>A port of The Sims 1 (PC) to the PlayStation Vita</b><br>
+  plays every complete PC edition, with all expansion packs, from your own game files<br>
+  clean-room C99 &middot; SimAntics interpreter &middot; isometric renderer on vitaGL
 </p>
 
-> **Works with every complete edition of The Sims:** **The Sims Legacy Collection** (Steam / Epic Games Store),
-> **The Sims Complete Collection**, and the earlier all-in-one editions of the PC game. Copy the files of your own
+> **VitaSim is a port of The Sims 1 for PC to the PS Vita.** It works with every complete edition of the PC game: **The Sims Legacy Collection** (Steam / Epic Games Store),
+> **The Sims Complete Collection**, and the earlier all-in-one editions. Copy the files of your own
 > installed game; VitaSim contains no game files.
 
 ---
@@ -46,7 +47,7 @@
 
 ## 1. Introduction
 
-VitaSim is a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your
+VitaSim is a port of The Sims 1 (PC) to the PS Vita: a new engine, written from scratch for the PS Vita, that plays The Sims (2000) from the files of your
 own copy of the game (Legacy Collection, Complete Collection or an earlier complete edition). It aims to look and behave as closely as possible to the original PC game.
 
 Two interfaces, switchable at any time in Settings > Basic (chosen on the first start, with a preview of both):
@@ -60,7 +61,7 @@ Both are controlled with the Vita's buttons, sticks and touch screen.
 
 ## 2. Status
 
-Playable from the neighbourhood through every expansion pack's areas (Downtown, Vacation Island, Old Town,
+The port of The Sims 1 (PC) is playable from the neighbourhood through every expansion pack's areas (Downtown, Vacation Island, Old Town,
 Studio Town, Magic Town), with live, buy and build modes, Create-A-Family, the family bin, the photo album,
 saving and loading.
 
@@ -83,6 +84,8 @@ This is a work in progress: see [Known Issues](#6-known-issues).
 - About 2.5 GB free on the memory card for your installed files.
 
 ## 4. Installation
+
+The port runs on the files of your own installed copy of The Sims 1 for PC; nothing of the game is included.
 
 1. Download `VitaSim_vX.Y.Z.vpk` from the [latest release](../../releases/latest) and install it with VitaShell. **You only need the VPK**: the release's `lgpl-sources` and `relink-kit` zips are there for the LGPL licence of vitaGL / vitaShaRK (see [NOTICES.md](NOTICES.md)).
 2. Copy the files of your own installation (Legacy Collection, for example
@@ -164,7 +167,7 @@ and a screenshot if you can.
 
 ## 7. License and Credits
 
-VitaSim is closed source. The parts by others and their licences are listed in [NOTICES.md](NOTICES.md); the
+VitaSim, the PS Vita port of The Sims 1 (PC), is closed source. The parts by others and their licences are listed in [NOTICES.md](NOTICES.md); the
 licence texts are in [LICENSES](LICENSES).
 
 The Sims, its files and artwork are the property of Electronic Arts Inc. and are not part of this project.
