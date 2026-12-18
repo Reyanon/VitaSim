@@ -59,7 +59,9 @@ Two interfaces, switchable at any time in Settings > Basic (chosen on the first 
 
 - **VitaSim UI** - a touch-first interface made for the Vita's screen: large buttons on the screen edges, status
   panels that can become movable windows, a fast item shelf for Buy and Build mode (categories, favourites,
-  recent items, custom content, eyedropper, place again) and an eye button that hides the interface.
+  recent items, custom content, eyedropper, place again) and an eye button that hides the interface. Its
+  neighbourhood is a full-screen, scrollable map with a top bar, lot cards, the family bin and its own
+  Create-A-Family / Create-A-Sim screens; its size can be set to 100 / 115 / 130 % (Settings > Graphics > New UI size).
 - **Original** - the original screens drawn 1:1 at 800x600 on the Vita's 960x544 display with a scrollable lot view.
 
 Both are controlled with the Vita's buttons, sticks and touch screen.
@@ -71,9 +73,10 @@ Studio Town, Magic Town), with live, buy and build modes, Create-A-Family, the f
 saving and loading.
 
 - 60 fps by default (30 fps can be chosen in Options > Graphics), using all four CPU cores.
-- 16 languages: English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish,
-  Portuguese, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese. Korean, Japanese and Chinese use the
-  Vita's system font; text the game has no translation for is shown in English.
+- 17 languages: English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish,
+  Portuguese, Polish, Japanese, Korean, Simplified Chinese, Traditional Chinese and Thai, plus Vietnamese with the
+  translation pack. Korean, Japanese and Chinese use the Vita's system font, Thai the game's own Thai font; text the
+  game has no translation for is shown in English.
 - The app checks GitHub for new releases and can update itself.
 
 This is a work in progress: see [Known Issues](#6-known-issues).
@@ -100,6 +103,7 @@ The port runs on the files of your own installed copy of The Sims 1 for PC; noth
    (`UserData2` ... `UserData8` for the other neighbourhoods). `Sims.exe` is not needed.
    Optional: some lines have no translation in the game files of non-English editions and are shown in English;
    `VitaSim-vX.Y.Z-translations.zip` from the same release fills them in (unzip it to `ux0:`, it adds `ux0:data/vitasim/lang/`).
+   The pack also adds Vietnamese (with its font) to Settings > Language.
 3. Start VitaSim. The first start builds a few caches and takes longer.
 
 ### Fonts
